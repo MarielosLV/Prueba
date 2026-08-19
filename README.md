@@ -1,2 +1,2 @@
 # Prueba
-prueba
+prueba antes de exposición
